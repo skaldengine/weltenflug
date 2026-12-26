@@ -1,19 +1,19 @@
 # ---------------- Tal
 
-[[entity]]
+[[object]]
 name = "boden"
 model = "tal"
 
-[[entity]]
+[[object]]
 name = "eis"
 model = "flusseis"
 snow = 0.02
 
-[[entity]]
+[[object]]
 name = "berge"
 model = "talberge"
 
-[[entity]]
+[[object]]
 name = "bruecke"
 model = "bruecke"
 pos = [31.7, 0, 55]

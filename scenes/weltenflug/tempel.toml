@@ -1,19 +1,19 @@
 # ---------------- Tempel: die Arena aus Winterwacht
 
-[[entity]]
+[[object]]
 name = "t_platz"
 model = "platz"
 snow = 0.45
 pos = [0, 7, -100]
 
-[[entity]]
+[[object]]
 name = "t_bann"
 model = "bannkreis"
 snow = 0
 glow = 1
 pos = [0, 7, -100]
 
-[[entity]]
+[[object]]
 name = "t_altar"
 model = "altar"
 pos = [0, 6.98, -100]
@@ -21,7 +21,7 @@ rot = [22.5, 0, 0]
 snow = 0.7
 collider = { shape = "cylinder", size = [0.8, 0.6], offset = [0, 0.6, 0] }
 
-[[entity]]
+[[object]]
 name = "t_menhir_0"
 model = "menhir0"
 pos = [6.56, 0, -87.74]
@@ -32,7 +32,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_1"
 model = "menhir3"
 pos = [12.06, 0, -93.08]
@@ -43,7 +43,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_2"
 model = "menhir2"
 pos = [13.89, 0, -99.36]
@@ -54,7 +54,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_3"
 model = "menhir1"
 pos = [12.76, 0, -105.52]
@@ -65,7 +65,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_4"
 model = "menhir0"
 pos = [-6.07, 0, -87.49]
@@ -76,7 +76,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_5"
 model = "menhir3"
 pos = [-12.09, 0, -93.14]
@@ -87,7 +87,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_6"
 model = "menhir2"
 pos = [-13.81, 0, -98.41]
@@ -98,7 +98,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_menhir_7"
 model = "menhir1"
 pos = [-12.75, 0, -105.53]
@@ -109,7 +109,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.1], offset = [0, 2.1, 0] }
 glow = 1
 
-[[entity]]
+[[object]]
 name = "t_tor"
 model = "tor"
 pos = [0, 0, -83.8]
@@ -117,7 +117,7 @@ rot = [0, 0, 0]
 ground = true
 snow = 0.8
 
-[[entity]]
+[[object]]
 name = "t_schale_0"
 model = "schale"
 pos = [7.57, 0, -92.43]
@@ -128,7 +128,7 @@ collider = { shape = "cylinder", size = [0.45, 0.6], offset = [0, 0.6, 0] }
 glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "t_schale_1"
 model = "schale"
 pos = [-7.57, 0, -92.43]
@@ -139,7 +139,7 @@ collider = { shape = "cylinder", size = [0.45, 0.6], offset = [0, 0.6, 0] }
 glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "t_schale_2"
 model = "schale"
 pos = [-7.35, 0, -107.35]
@@ -150,7 +150,7 @@ collider = { shape = "cylinder", size = [0.45, 0.6], offset = [0, 0.6, 0] }
 glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "t_schale_3"
 model = "schale"
 pos = [7.35, 0, -107.35]
@@ -161,7 +161,7 @@ collider = { shape = "cylinder", size = [0.45, 0.6], offset = [0, 0.6, 0] }
 glow = 1
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "t_eis_0"
 model = "eis0"
 pos = [0.96, -0.12, -106.92]
@@ -170,7 +170,7 @@ scale = 0.83
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_1"
 model = "eis1"
 pos = [0.98, -0.12, -105.92]
@@ -179,7 +179,7 @@ scale = 0.97
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_2"
 model = "eis0"
 pos = [-0.04, -0.12, -105.68]
@@ -188,7 +188,7 @@ scale = 0.95
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_3"
 model = "eis1"
 pos = [-0.72, -0.12, -106]
@@ -197,7 +197,7 @@ scale = 0.87
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_4"
 model = "eis0"
 pos = [-1.55, -0.12, -106.77]
@@ -206,7 +206,7 @@ scale = 0.88
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_5"
 model = "eis1"
 pos = [-0.96, -0.12, -107.38]
@@ -215,7 +215,7 @@ scale = 0.89
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_6"
 model = "eis0"
 pos = [-0.33, -0.12, -108.11]
@@ -224,7 +224,7 @@ scale = 0.79
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_7"
 model = "eis1"
 pos = [0.03, -0.12, -108.27]
@@ -233,7 +233,7 @@ scale = 0.61
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "t_eis_8"
 model = "eis0"
 pos = [0.91, -0.12, -107.91]
@@ -242,7 +242,7 @@ scale = 0.71
 ground = true
 snow = 0.35
 
-[[entity]]
+[[object]]
 name = "schwert"
 model = "sword"
 pos = [0, 8.43, -100]

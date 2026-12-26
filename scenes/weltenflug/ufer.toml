@@ -1,61 +1,61 @@
 # ---------------- Ufer: Fels, Wurzeln, Schilf
 
-[[entity]]
+[[object]]
 model = "boot"
 pos = [18.6, -1.5, -7.6]
 rot = [64, 0, 5]
 snow = 0.5
 name = "boot"
 
-[[entity]]
+[[object]]
 model = "eisfall"
 pos = [26.676, -1.85, -157]
 rot = [4, 0, 0]
 scale = 2
 snow = 0.8
 
-[[entity]]
+[[object]]
 model = "eisfall"
 pos = [34.176, -1.85, -159]
 rot = [-8, 0, 0]
 scale = 2.1
 snow = 0.8
 
-[[entity]]
+[[object]]
 model = "boot"
 pos = [29.2, -1.53, 38.5]
 rot = [-30, 0, -6]
 snow = 0.6
 
-[[entity]]
+[[object]]
 model = "fischgestell"
 pos = [14.4, 0, -7.6]
 rot = [74, 0, 0]
 snow = 0.4
 ground = true
 
-[[entity]]
+[[object]]
 model = "schlitten"
 pos = [6.4, 0, 1.6]
 rot = [205, 0, 0]
 snow = 0.4
 ground = true
 
-[[entity]]
+[[object]]
 model = "schlitten"
 pos = [-19.5, 0, 11.6]
 rot = [78, 0, 0]
 snow = 0.45
 ground = true
 
-[[entity]]
+[[object]]
 model = "stumpf"
 pos = [-8, 0, -13.6]
 rot = [40, 0, 0]
 snow = 0.6
 ground = true
 
-[[entity]]
+[[object]]
 model = "stumpf"
 pos = [12.8, 0, 20.2]
 rot = [210, 0, 0]

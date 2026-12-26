@@ -24,7 +24,7 @@ def block(kind, **k):
 def ent(model, x, z, yaw=0, y=0, **k):
     k.setdefault("ground", True)
     k.setdefault("snow", 0.7)
-    block("entity", model=model, pos=[x, y, z], rot=yaw if isinstance(yaw, list) else [yaw, 0, 0], **k)
+    block("object", model=model, pos=[x, y, z], rot=yaw if isinstance(yaw, list) else [yaw, 0, 0], **k)
 
 
 KOPF = """# Von art/welt.py erzeugt. Änderungen hier wirken sofort, gehen aber \
@@ -61,4 +61,4 @@ def titel(t):
 
 
 def frei(model, x, y, z, yaw=0, **k):
-    block("entity", model=model, pos=[x, y, z], rot=yaw if isinstance(yaw, list) else [yaw, 0, 0], **k)
+    block("object", model=model, pos=[x, y, z], rot=yaw if isinstance(yaw, list) else [yaw, 0, 0], **k)

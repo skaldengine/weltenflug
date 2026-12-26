@@ -39,7 +39,7 @@ function M.neu(x, z, yaw, farben, haltung, groesse)
     elseif haltung == "tragen" then
         world:spawn({ model = "buendel", scale = 1 }):attach(e, "chest", v3(0, -0.16, -0.17), v3(180, 0, 0))
     elseif haltung == "stock" then
-        world:spawn({ model = "stab" }):attach(e, "hand", v3(), v3(0, 0, -90))
+        world:spawn({ model = "stab" }):attach(e, "hand_r", v3(), v3(0, 0, -90))
     end
     return e
 end
@@ -47,7 +47,7 @@ end
 -- Auf einen Weg schicken. start = Anteil 0 … 1, o wie bei crowd.walk
 function M.weg(e, punkte, start, o)
     o = o or {}
-    o.punkte, o.start = punkte, start
+    o.points, o.start = punkte, start
     o.speed = o.speed or rand(1.05, 1.45)
     return crowd.walk(e, o)
 end

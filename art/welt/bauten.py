@@ -21,7 +21,7 @@ def turm_burg():
         glow=1,
         light=dict(pos=[0, 13.4, 0], power=22, range=26, **{**LA, "radius": 0.3}),
     )
-    block("entity", name="burg", model="burg", pos=[ax, ah + 0.2, az], rot=[-28, 0, 0], glow=1, snow=0.75)
+    block("object", name="burg", model="burg", pos=[ax, ah + 0.2, az], rot=[-28, 0, 0], glow=1, snow=0.75)
 
 
 def tempel():
@@ -37,9 +37,9 @@ def tempel():
         e["name"] = "t_" + e["name"] if e.get("name") else None
         if e["model"] in ("bannkreis",) or "menhir" in e["model"]:
             e["glow"] = 1.0
-        block("entity", **e)
+        block("object", **e)
     block(
-        "entity",
+        "object",
         name="schwert",
         model="sword",
         pos=[x0, h0 + 1.43, z0],
@@ -61,7 +61,7 @@ def muehle_tor():
     frei("holztor", TO[0], hoehe(*TO[:2]) - 0.1, TO[1], TO[2], name="tor", glow=1, snow=0.7)
     for s in (-1, 1):
         block(
-            "entity",
+            "object",
             model="handlaterne",
             pos=[TO[0] + 1.5 * s, hoehe(*TO[:2]) + 2.0, TO[1]],
             visible=False,
