@@ -59,14 +59,14 @@ if __name__ == "__main__":
         "# Von art/schau.py erzeugt: Modelle zum Begutachten\n"
         + env
         + "[camera]\npos = [0, 3, 14]\ntarget = [0, 1, 0]\nfov = 45\n\n"
-        '[[entity]]\nname = "schauboden"\nmodel = "schauboden"\n'
+        '[[object]]\nname = "schauboden"\nmodel = "schauboden"\n'
     )
     x = -60.0
     for n in A:
         a, b = masse(n)
         w = max(b[0] - a[0], b[2] - a[2])
         x += w / 2 + 3
-        o += '\n[[entity]]\nname = "%s"\nmodel = "%s"\npos = [%.2f, %.2f, 0]\n' % (
+        o += '\n[[object]]\nname = "%s"\nmodel = "%s"\npos = [%.2f, %.2f, 0]\n' % (
             n,
             n,
             x - (a[0] + b[0]) / 2,

@@ -1,5 +1,5 @@
 format = 2
-engine = "nightly"
+engine = "0.3.0"
 title = "Weltenflug"
 start = "weltenflug"
 height = "tal.hgt"

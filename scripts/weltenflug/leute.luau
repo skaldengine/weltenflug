@@ -15,10 +15,10 @@ local function unterwegs()
     weg(mensch(0, 0, 0, { "braun", "ocker", "gruen" }, "laterne"), W.STRASSE, 0.90, { dir = -1 })
     weg(mensch(0, 0, 0, { "blau", "dunkel", "ocker" }, "stock"), W.STRASSE, 0.80, { speed = 0.9 })
     -- Gasse und Steg
-    weg(mensch(0, 0, 0, { "gruen", "ocker", "rot" }), W.GASSE, 0.15, { halt = { [6] = { secs = 5, clip = "winken" } } })
+    weg(mensch(0, 0, 0, { "gruen", "ocker", "rot" }), W.GASSE, 0.15, { stops = { [6] = { secs = 5, clip = "winken" } } })
     weg(mensch(0, 0, 0, { "rot", "weiss", "dunkel" }, "tragen"), W.GASSE, 0.55, { dir = -1, speed = 1.0 })
     weg(mensch(0, 0, 0, { "lila", "braun", "ocker" }, "laterne"), W.GASSE, 0.8)
-    weg(mensch(0, 0, 0, { "ocker", "blau", "weiss" }), W.STEG, 0.5, { halt = { [5] = { secs = 6 } } })
+    weg(mensch(0, 0, 0, { "ocker", "blau", "weiss" }), W.STEG, 0.5, { stops = { [5] = { secs = 6 } } })
     weg(mensch(0, 0, 0, { "dunkel", "braun", "rot" }, "tragen"), W.STEG, 0.9, { dir = -1, speed = 1.05 })
     weg(mensch(0, 0, 0, { "blau", "rot", "weiss" }), W.HOF, 0.3, { ring = true })
     -- Kinder jagen sich um das Feuer

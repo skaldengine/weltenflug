@@ -13,8 +13,8 @@ def tal():
     """Gelände, Eis, Berge und die Brücke"""
     titel("Tal")
     for n, m in (("boden", "tal"), ("eis", "flusseis"), ("berge", "talberge")):
-        block("entity", name=n, model=m, snow=0.02 if m == "flusseis" else None)
-    block("entity", name="bruecke", model="bruecke", pos=[bx, 0, bz], snow=0.55)
+        block("object", name=n, model=m, snow=0.02 if m == "flusseis" else None)
+    block("object", name="bruecke", model="bruecke", pos=[bx, 0, bz], snow=0.55)
 
 
 def haeuser():

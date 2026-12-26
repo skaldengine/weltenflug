@@ -47,7 +47,7 @@ end
 -- Auf einen Weg schicken. start = Anteil 0 … 1, o wie bei crowd.walk
 function M.weg(e, punkte, start, o)
     o = o or {}
-    o.punkte, o.start = punkte, start
+    o.points, o.start = punkte, start
     o.speed = o.speed or rand(1.05, 1.45)
     return crowd.walk(e, o)
 end
