@@ -1,6 +1,6 @@
 # ---------------- Häuser: Eiszapfen, Leitern, Efeu, Kram
 
-[[entity]]
+[[object]]
 model = "schaf0"
 pos = [12.6, -0.05, 5]
 rot = [30, 0, 0]
@@ -9,7 +9,7 @@ snow = 0.35
 name = "schaf_0"
 ground = true
 
-[[entity]]
+[[object]]
 model = "schaf1"
 pos = [14.2, -0.05, 6.6]
 rot = [200, 0, 0]
@@ -18,7 +18,7 @@ snow = 0.35
 name = "schaf_1"
 ground = true
 
-[[entity]]
+[[object]]
 model = "schaf0"
 pos = [13, -0.05, 8]
 rot = [110, 0, 0]
@@ -27,7 +27,7 @@ snow = 0.35
 name = "schaf_2"
 ground = true
 
-[[entity]]
+[[object]]
 model = "schaf1"
 pos = [15, -0.05, 4.4]
 rot = [290, 0, 0]
@@ -36,7 +36,7 @@ snow = 0.35
 name = "schaf_3"
 ground = true
 
-[[entity]]
+[[object]]
 model = "schaf0"
 pos = [11.9, -0.05, 6.6]
 rot = [160, 0, 0]
@@ -45,7 +45,7 @@ snow = 0.35
 name = "schaf_4"
 ground = true
 
-[[entity]]
+[[object]]
 model = "schaf1"
 pos = [-33.5, -0.05, -9.5]
 rot = [40, 0, 0]
@@ -54,7 +54,7 @@ snow = 0.35
 name = "schaf_5"
 ground = true
 
-[[entity]]
+[[object]]
 model = "schaf0"
 pos = [-35.2, -0.05, -8.2]
 rot = [200, 0, 0]
